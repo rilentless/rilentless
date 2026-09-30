@@ -1,59 +1,72 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hi%2C+I'm+Ripan+Baidya;Let's+Connect+!)](https://git.io/typing-svg)
+<h3>Hi, I'm Ripan 👋</h3>
 
-I'm a full-stack Java developer proficient in building backend and cloud-native applications. A curious developer with busy mind.
+<!-- About me -->
+<p>I like to build scalable architecture on the cloud. I have hands on experience in different aspects of Backend Engineering and Cloud Native technologies. Hugely interested in Microservices, System Design and Problem Solving.</p>
 
-### 🌐 Connect with me
+<!-- Social links & Connection details -->
+<h3>Connect with me</h3>
+<p>
+  <a href="https://www.linkedin.com/in/ripanbaidya/" target="_blank">
+    <img src="https://www.readmecodegen.com/api/social-icon?name=linkedin&size=40" width="40" height="40" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/ridominus/" target="_blank">
+    <img src="https://www.readmecodegen.com/api/social-icon?name=instagram&size=40" width="40" height="40" alt="Instagram" />
+  </a>
+  <a href="https://www.youtube.com/@ripanbdya" target="_blank">
+    <img src="https://www.readmecodegen.com/api/social-icon?name=youtube&size=40" width="40" height="40" alt="YouTube" />
+  </a>
+</p>
 
-<a href="https://www.linkedin.com/in/ripanbaidya/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" />
+<!-- Technologies & Tools -->
+<h3>Technologies</h3>
+<p align="left">
+  <img src="https://www.readmecodegen.com/api/social-icon?name=java&size=40" width="40" height="40" alt="Java" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=python&size=40" width="40" height="40" alt="Python" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=spring&size=40" width="40" height="40" alt="Spring" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=hibernate&size=40" width="40" height="40" alt="Hibernate" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=postgresql&size=40" width="40" height="40" alt="PostgreSQL" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=mysql&size=40" width="40" height="40" alt="MySQL" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=mongodb&size=40" width="40" height="40" alt="MongoDB" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=redis&size=40" width="40" height="40" alt="Redis" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=graphql&size=40" width="40" height="40" alt="GraphQL" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=apachekafka&size=40" width="40" height="40" alt="Kafka" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=apachemaven&size=40" width="40" height="40" alt="Maven" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=typescript&size=40" width="40" height="40" alt="TypeScript" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=react&size=40" width="40" height="40" alt="React" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=tailwindcss&size=40" width="40" height="40" alt="Tailwind CSS" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=vite&size=40" width="40" height="40" alt="Vite" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=docker&size=40" width="40" height="40" alt="Docker" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=kubernetes&size=40" width="40" height="40" alt="Kubernetes" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=googlecloud&size=40" width="40" height="40" alt="Google Cloud" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=aws&size=40" width="40" height="40" alt="AWS" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=git&size=40" width="40" height="40" alt="Git" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=githubactions&size=40" width="40" height="40" alt="GitHub Actions" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=linux&size=40" width="40" height="40" alt="Linux" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=prometheus&size=40" width="40" height="40" alt="Prometheus" />
+  <img src="https://www.readmecodegen.com/api/social-icon?name=grafana&size=40" width="40" height="40" alt="Grafana" />
+</p>
+
+<!-- Github & LeetCode profile details -->
+<h3>Profile's</h3>
+
+<p>GitHub</p>
+
+<a href="https://github.com/ripanbaidya" target="_blank">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ripanbaidya&theme=radical"
+    alt="GitHub Profile Details"
+  />
 </a>
-<a href="https://www.instagram.com/ridominus/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="40" />
+
+<br/>
+
+<p>LeetCode</p>
+
+<a href="https://leetcode.com/u/ripanbaidya/" target="_blank">
+  <img 
+    src="https://leetcard.jacoblin.cool/ripanbaidya?ext=contest"
+    alt="LeetCode Stats"
+  />
 </a>
 
-### 🚀 Technologies & Tools
-
-<div style="width: 100%;">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=header&text=%20" style="width: 100%;" />
-</div>
-
-[![Backend](https://skillicons.dev/icons?i=java,python,spring,hibernate,postgres,mysql,mongo,redis,graphql,kafka,maven)](https://skillicons.dev)
-[![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,vite)](https://skillicons.dev)
-[![Deployment](https://skillicons.dev/icons?i=docker,kubernetes,gcp,git,githubactions,linux,prometheus,grafana)](https://skillicons.dev)
-
-<div style="width: 100%;">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=2" style="width: 100%;" />
-</div>
-
-<table>
-  <tr>
-    <th>GitHub </th>
-    <th>LeetCode</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/ripanbaidya">
-        <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ripanbaidya&theme=2077"
-          height="180"
-          alt="GitHub Stats"
-        />
-        <img
-          src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ripanbaidya&theme=2077"
-          height="180"
-          alt="Most Used Languages"
-        />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://leetcode.com/u/ripanbaidya/" target="_blank">
-        <img
-          src="https://leetcard.jacoblin.cool/ripanbaidya?ext=contest"
-          alt="LeetCode Stats"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer&text=%20&fontAlign=40&fontAlignY=40&fontSize=20" style="width: 100%;" />
+<hr>
