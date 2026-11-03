@@ -51,9 +51,9 @@
 
 <p>GitHub</p>
 
-<a href="https://github.com/ripanbaidya" target="_blank">
+<a href="https://github.com/relntlx" target="_blank">
   <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ripanbaidya&theme=radical"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=relntlx&theme=radical"
     alt="GitHub Profile Details"
   />
 </a>
