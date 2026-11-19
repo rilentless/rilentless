@@ -12,7 +12,7 @@ I have expertise in building full-stack and cloud-native applications with stron
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,python,ts,spring,postgres,mongo,react,docker,kubernetes,aws" />
+    <img src="https://skillicons.dev/icons?i=java,python,spring,ts,tailwind,react,nextjs,postgres,redis,docker,kubernetes,aws" />
   </a>
 </p>
 
